@@ -1,0 +1,12 @@
+node_modules
+build
+
+# Local environment files may contain API keys.
+.env
+.env.*
+!.env.example
+!.env.server.example
+
+# Local development artifacts.
+*.log
+.DS_Store
